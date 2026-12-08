@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ctsc-logo.png" alt="CTSC: Client Technology Solutions &amp; Consulting, Stanford University IT" width="480">
+  <img src="https://raw.githubusercontent.com/stanford-ctsc/.github/main/profile/ctsc-logo.png" alt="CTSC: Client Technology Solutions &amp; Consulting, Stanford University IT" width="480">
 </p>
 
 # Client Technology Solutions and Consulting
